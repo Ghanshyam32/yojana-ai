@@ -97,7 +97,6 @@ gemini.api-key=YOUR_GEMINI_API_KEY_HERE
 gemini.api-url=https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent
 ```
 
-> ⚠️ Never commit your API key. Add `application.properties` to `.gitignore` or use environment variables.
 
 ### 4. Run
 
